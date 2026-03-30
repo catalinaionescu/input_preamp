@@ -1,0 +1,39 @@
+** Profile: "SCHEMATIC1-Frecventa"  [ D:\suferinta\an 3\P1_2023_434A_Ionescu_Maria_Catalina_PAI_N5_OrCAD\Schematics\proiect1-pspicefiles\schematic1\frecventa.sim ] 
+
+** Creating circuit file "Frecventa.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\catyc\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\23.1.0\PSpice.ini file:
+.lib "C:\Users\catyc\Desktop\P1_2023_432E_VIDEANU_CATALIN_OW_N24_ORCAD\Schematics\OW_Schema Electrica\Proiect 1 Videanu Catalin-PSp"
++ "iceFiles\SCHEMATIC1\gh\smls14bet.lib" 
+.lib "C:\Users\catyc\Desktop\P1_2023_432E_VIDEANU_CATALIN_OW_N24_ORCAD\Schematics\OW_Schema Electrica\Proiect 1 Videanu Catalin-PSp"
++ "iceFiles\SCHEMATIC1\gh\opto.lib" 
+.lib "C:\Users\catyc\Desktop\P1_2023_432E_VIDEANU_CATALIN_OW_N24_ORCAD\Schematics\OW_Schema Electrica\Proiect 1 Videanu Catalin-PSp"
++ "iceFiles\SCHEMATIC1\gh\mmbfj309lt1g.lib" 
+.lib "C:\Users\catyc\Desktop\P1_2023_432E_VIDEANU_CATALIN_OW_N24_ORCAD\Schematics\OW_Schema Electrica\Proiect 1 Videanu Catalin-PSp"
++ "iceFiles\SCHEMATIC1\gh\BZX84C5V1.lib" 
+.lib "C:\Users\catyc\Desktop\P1_2023_432E_VIDEANU_CATALIN_OW_N24_ORCAD\Schematics\OW_Schema Electrica\Proiect 1 Videanu Catalin-PSp"
++ "iceFiles\SCHEMATIC1\gh\bzx84c2v7.lib" 
+.lib "C:\Users\catyc\Desktop\P1_2023_432E_VIDEANU_CATALIN_OW_N24_ORCAD\Schematics\OW_Schema Electrica\Proiect 1 Videanu Catalin-PSp"
++ "iceFiles\SCHEMATIC1\gh\BC856B.lib" 
+.lib "C:\Users\catyc\Desktop\P1_2023_432E_VIDEANU_CATALIN_OW_N24_ORCAD\Schematics\OW_Schema Electrica\Proiect 1 Videanu Catalin-PSp"
++ "iceFiles\SCHEMATIC1\gh\BC846B.lib" 
+.lib "C:\Users\catyc\Desktop\P1_2023_432E_VIDEANU_CATALIN_OW_N24_ORCAD\Schematics\OW_Schema Electrica\Proiect 1 Videanu Catalin-PSp"
++ "iceFiles\SCHEMATIC1\gh\bc817-25.lib" 
+.lib "C:\Users\catyc\Desktop\P1_2023_432E_VIDEANU_CATALIN_OW_N24_ORCAD\Schematics\OW_Schema Electrica\Proiect 1 Videanu Catalin-PSp"
++ "iceFiles\SCHEMATIC1\gh\bc807-25.lib" 
+.lib "C:\Users\catyc\Desktop\P1_2023_432E_VIDEANU_CATALIN_OW_N24_ORCAD\Schematics\OW_Schema Electrica\Proiect 1 Videanu Catalin-PSp"
++ "iceFiles\SCHEMATIC1\gh\1n4148.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.AC DEC 10 1Hz 100000kHz
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+.END

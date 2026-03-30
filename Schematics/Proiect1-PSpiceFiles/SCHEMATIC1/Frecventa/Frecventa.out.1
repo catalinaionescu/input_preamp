@@ -1,0 +1,59 @@
+
+**** 11/13/23 16:27:24 *** PSpice 23.1.0 (29 September 2023) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Frecventa"  [ D:\suferinta\an 3\proiect1\Proiect1-PSpiceFiles\SCHEMATIC1\Frecventa.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Frecventa.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\catyc\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\23.1.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.AC LIN 9 1Hz 100MHz
+--------------$
+ERROR(ORPSIM-16103): Invalid value
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source PROIECT1
+R_R4         VCC N14746 15k
+C_C1         N14906 N14968 Cbreak 10u 
+C_C6         N14800 N15272 Cbreak 3.9n 
+R_R9         N14922 N15272 68k
+R_R2         N14750 VCC 200k
+R_R10         N15272 N14800 820k
+C_C4         0 N14914 Cbreak 20u 
+R_R5         N14914 0 1k
+C_C5         N15272 N14922 Cbreak 1n 
+R_R3         0 N14922 1k
+R_R6         N14914 N14906 360k
+C_C3         N14800 N14814 Cbreak 10u 
+V_V2         N14968 0  AC 5mv
++SIN 0 5mv 1kHz 0 0 0
+R_R1         0 N14968 50k
+V_V1         VCC 0 18Vdc
+C_C2         N14746 N14800 Cbreak 15u 
+R_R11         0 N14814 25k
+Q_Q1         N14750 N14906 N14922 BC846B 
+Q_Q2         N14746 N14750 N14914 BC846B 
+
+**** RESUMING Frecventa.cir ****
+.END
+

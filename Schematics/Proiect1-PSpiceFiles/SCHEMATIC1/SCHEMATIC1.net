@@ -1,0 +1,33 @@
+* source PROIECT1
+R_R42         N14790 N147021 4.7k
+C_C1         N14906 N14968 Cbreak 4.7u 
+C_C6         N14800 N15272 Cbreak 1n 
+R_R9         N14922 N15272 68k
+R_R21         N22482 VCC 100k
+R_R10         N15272 N152361 510k
+C_C4         0 N14914 Cbreak 10u 
+R_R5         N14914 0 1k
+C_C5         N15272 N14922 Cbreak 1n 
+R_R3         0 N14922 1k
+R_R6         N149520 N14906 330k
+C_C3         N14800 N14814 Cbreak 4.7u 
+V_V2         N14968 0  AC 2.5mv
++SIN 0 2.5mv 1kHz 0 0 0
+R_R11         N21856 N14968 47k
+V_V1         VCC 0 18Vdc
+C_C2         N14790 N14800 Cbreak 4.7u 
+R_R71         N21643 N14814 22k
+Q_Q1         N14842 N14906 N14922 BC846B 
+Q_Q2         N14790 N14842 N14914 BC846B 
+C_C41         0 N14914 Cbreak 10u 
+C_C61         N14800 N15272 Cbreak 1n 
+C_C62         N14800 N15272 Cbreak 2.2n 
+R_R61         N209400 N149520 15k
+R_R62         N14914 N209400 15k
+R_R41         N147021 VCC 10k
+R_R72         0 N21643 2.7k
+R_R12         0 N21856 3.3k
+R_R101         N152361 N221471 150k
+R_R102         N221471 N22294 150k
+R_R103         N22294 N14800 10k
+R_R22         N14842 N22482 100k
